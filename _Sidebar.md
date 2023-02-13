@@ -13,7 +13,7 @@
 [Week 1 - Front End](https://github.com/JarnoVoogd/projectTech/wiki/Week-1-%7C-Front-End)
 
 
-### [WEEK 2]()
+### [WEEK 2](https://github.com/JarnoVoogd/projectTech/wiki#week-1)
 
 [Week 2 - Project Tech](https://github.com/JarnoVoogd/projectTech/wiki/Week-1----Project-Tech)
 
