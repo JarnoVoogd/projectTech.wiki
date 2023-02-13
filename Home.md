@@ -11,7 +11,7 @@ In deze wiki houd ik wekelijks bij wat ik gedaan heb en wat ik nog moet doen.
 <details>
 <summary></summary>
 <br>
-[Week 1 - Project Tech]()
+## [Week 1 - Project Tech]()
 <br>
 [Week 1 - Back End]()
 <br>
