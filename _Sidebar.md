@@ -4,7 +4,7 @@
 
 ## [📅 Logboek ](https://github.com/JarnoVoogd/projectTech/wiki)
 
-### [WEEK 1]()
+### [WEEK 1](https://github.com/JarnoVoogd/projectTech/wiki#week-1)
 
 [Week 1 - Project Tech](https://github.com/JarnoVoogd/projectTech/wiki/Week-1----Project-Tech)
 
