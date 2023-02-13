@@ -2,7 +2,7 @@ In deze wiki houd ik wekelijks bij wat ik gedaan heb en wat ik nog moet doen.
 
 ## [🏠 Home ](https://github.com/JarnoVoogd/projectTech/wiki)
 
-
+Project Tech is opgebouwd uit 3 vakken; Project Tech, Back End en Front End. In het eerste deel van Project Tech zal ik bij de verschillende vakken apart werken aan onderdelen van mijn 'feature'. Vanaf week 5 zullen de drie vakken samengevoegd worden en moet ik mijn feature samenstellen.
 
 ## [📅 Logboek ](https://github.com/JarnoVoogd/projectTech/wiki)
 
