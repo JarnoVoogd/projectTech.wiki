@@ -8,7 +8,20 @@ In deze wiki houd ik wekelijks bij wat ik gedaan heb en wat ik nog moet doen.
 
 ### [Week 1]()
 
-### [Week 2]()
+<details>
+<summary>### Week 1</summary>
+<br>
+[Week 1 - Project Tech]()
+[Week 1 - Back End]()
+[Week 1 - Front End]()
+</details>
 
+<details>
+<summary>### Week 2</summary>
+<br>
+[Week 2 - Project Tech]()
+[Week 2 - Back End]()
+[Week 2 - Front End]()
+</details>
 
 ## 
