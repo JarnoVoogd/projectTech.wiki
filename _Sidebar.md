@@ -21,3 +21,6 @@
 
 [Week 2 - Front End](https://github.com/JarnoVoogd/projectTech/wiki/Week-1-%7C-Front-End)
 ## 
+
+
+## [📋 Documentatie ](https://github.com/JarnoVoogd/projectTech/wiki)
