@@ -4,7 +4,9 @@
 
 ## [📅 Logboek ](https://github.com/JarnoVoogd/projectTech/wiki)
 
-### WEEK 1
+<details>
+<summary>WEEK 1</summary>
+<br>
 
 [Week 1 - Project Tech](https://github.com/JarnoVoogd/projectTech/wiki/Week-1----Project-Tech)
 
@@ -12,15 +14,20 @@
 
 [Week 1 - Front End](https://github.com/JarnoVoogd/projectTech/wiki/Week-1-%7C-Front-End)
 
-
-### WEEK 2
+</details>
+<br>
+<details>
+<summary>WEEK 2</summary>
+<br>
 
 [Week 2 - Project Tech](https://github.com/JarnoVoogd/projectTech/wiki/Week-2-%7C-Project-Tech)
 
 [Week 2 - Back End](https://github.com/JarnoVoogd/projectTech/wiki/Week-2-%7C-Back-End)
 
 [Week 2 - Front End](https://github.com/JarnoVoogd/projectTech/wiki/Week-2-%7C-Front-End)
-## 
+
+</details>
+
 
 
 ## [📋 Documentatie ](https://github.com/JarnoVoogd/projectTech/wiki#-documentatie-)
