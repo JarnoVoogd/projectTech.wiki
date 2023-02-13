@@ -23,4 +23,4 @@
 ## 
 
 
-## [📋 Documentatie ](https://github.com/JarnoVoogd/projectTech/wiki)
+## [📋 Documentatie ](https://github.com/JarnoVoogd/projectTech/wiki#-documentatie-)
