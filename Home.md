@@ -23,3 +23,5 @@ Project Tech is opgebouwd uit 3 vakken; Project Tech, Back End en Front End. In 
 
 [Week 2 - Front End](https://github.com/JarnoVoogd/projectTech/wiki/Week-2-%7C-Front-End)
 ## 
+
+## [📋 Documentatie ](https://github.com/JarnoVoogd/projectTech/wiki)
