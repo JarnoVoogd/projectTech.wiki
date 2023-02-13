@@ -10,7 +10,7 @@
 
 [Week 1 - Back End]()
 
-[Week 1 - Front End]()
+[Week 1 - Front End](https://github.com/JarnoVoogd/projectTech/wiki/Week-1-%7C-Front-End)
 
 
 ## 
