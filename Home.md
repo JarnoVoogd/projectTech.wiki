@@ -8,7 +8,7 @@ In deze wiki houd ik wekelijks bij wat ik gedaan heb en wat ik nog moet doen.
 
 ### WEEK 1
 
-[Week 1 - Project Tech]()
+[Week 1 - Project Tech](https://github.com/JarnoVoogd/projectTech/wiki/Week-1----Project-Tech)
 
 [Week 1 - Back End]()
 
