@@ -1,4 +1,4 @@
-In deze wiki houd ik wekelijks bij wat ik gedaan heb en wat ik nog moet doen.
+In deze wiki houd ik wekelijks bij wat ik gedaan heb en wat ik nog moet doen voor Project Tech
 
 ## [🏠 Home ](https://github.com/JarnoVoogd/projectTech/wiki)
 
