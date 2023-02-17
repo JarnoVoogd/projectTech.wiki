@@ -1,67 +1,28 @@
-## [🏠 Home ](https://github.com/JarnoVoogd/projectTech/wiki)
+## Concept
+* [Ideas & Concept](https://github.com/cmda-bt/pt-course-21-22/wiki/concept)
+* [Target Audience](https://github.com/cmda-bt/pt-course-21-22/wiki/audience)
+* [Job Stories](https://github.com/cmda-bt/pt-course-21-22/wiki/story)
+* [Requirements](https://github.com/cmda-bt/pt-course-21-22/wiki/requirements)
+* [Design & Styling](https://github.com/cmda-bt/pt-course-21-22/wiki/design)
+* [Interface](https://github.com/cmda-bt/pt-course-21-22/wiki/interface)
 
+## Configuration
+* [Version Control](https://github.com/cmda-bt/pt-course-21-22/wiki/git)
+* [Local Dev Environment](https://github.com/cmda-bt/pt-course-21-22/wiki/local)
+* [Linters and Standards](https://github.com/cmda-bt/pt-course-21-22/wiki/linters)
+* [Deployment](https://github.com/cmda-bt/pt-course-21-22/wiki/deployment)
 
+## Server-side
+* [Templating engine](https://github.com/cmda-bt/pt-course-21-22/wiki/templating)
+* [Application structure](https://github.com/cmda-bt/pt-course-21-22/wiki/structure)
+* [Database structure](https://github.com/cmda-bt/pt-course-21-22/wiki/database)
 
-## [📅 Logboek ](https://github.com/JarnoVoogd/projectTech/wiki)
+## Client-side
+* [Progressive Enhancement](https://github.com/cmda-bt/pt-course-21-22/wiki/enhancement)
+* [API's research](https://github.com/cmda-bt/pt-course-21-22/wiki/api)
+* [Client-side Component](https://github.com/cmda-bt/pt-course-21-22/wiki/component)
 
-<details>
-<summary>WEEK 1</summary>
-<br>
-
-[Week 1 - Project Tech](https://github.com/JarnoVoogd/projectTech/wiki/Week-1----Project-Tech)
-
-[Week 1 - Back End](https://github.com/JarnoVoogd/projectTech/wiki/Week-1-%7C-Back-End)
-
-[Week 1 - Front End](https://github.com/JarnoVoogd/projectTech/wiki/Week-1-%7C-Front-End)
-
-</details>
-<br>
-<details>
-<summary>WEEK 2</summary>
-<br>
-
-[Week 2 - Project Tech](https://github.com/JarnoVoogd/projectTech/wiki/Week-2-%7C-Project-Tech)
-
-[Week 2 - Back End](https://github.com/JarnoVoogd/projectTech/wiki/Week-2-%7C-Back-End)
-
-[Week 2 - Front End](https://github.com/JarnoVoogd/projectTech/wiki/Week-2-%7C-Front-End)
-
-</details>
-<br>
-<details>
-<summary>WEEK 3</summary>
-<br>
-
-[Week 3 - Project Tech]()
-
-[Week 3 - Back End]()
-
-[Week 3 - Front End]()
-
-</details>
-<br>
-<details>
-<summary>WEEK 4</summary>
-<br>
-
-[Week 4 - Project Tech]()
-
-[Week 4 - Back End]()
-
-[Week 4 - Front End]()
-
-</details>
-<br>
-<details>
-<summary>WEEK 5</summary>
-<br>
-
-[Week 5 - Project Tech]()
-
-[Week 5 - Back End]()
-
-[Week 5 - Front End]()
-
-</details>
-
-## [📋 Documentatie ](https://github.com/JarnoVoogd/projectTech/wiki#-documentatie-)
+## Meta 
+* [Feedback](https://github.com/cmda-bt/pt-course-21-22/wiki/feedback)
+* [Process](https://github.com/cmda-bt/pt-course-21-22/wiki/process)
+* [Resources](https://github.com/cmda-bt/pt-course-21-22/wiki/resources)

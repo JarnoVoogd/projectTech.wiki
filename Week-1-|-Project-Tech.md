@@ -1,1 +1,0 @@
-Hier staat mijn werk van week 1 
