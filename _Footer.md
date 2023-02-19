@@ -1,1 +1,1 @@
-Wiki for Blok Tech | Jarno Voogd | YOUR_CLASS |
+Wiki for Blok Tech | Jarno Voogd | Tech 1 |
