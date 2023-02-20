@@ -1,13 +1,17 @@
 # Target Audience
 
-Think about your target audience. It always helps to have one core audience you will be designing for. For example; sport fanatics to match people based on sports, netflixers to match people based on what series they want to watch etc. 
+**Chosen Job Story:** <br>
+* When I want to meet new people to hang, go-out or go to festivals with, I want to be able to match with them based on their taste in music.
 
-- What do you know about these people
-- What are their wishes and challenges? 
-- Can you find more information about them online? 
-- Can you talk to a few members of your target audience to ask them what they think is important?
+**Target Audience Information:**
+* Who is/are the target audience?
+    * People aged between 18 and 35
+    * They like to go out/to festivals
+    * They listen to music all the time
+* What are their wishes and challenges?
+    * They want to meet like-minded people
+    * They want to meet people with the same taste in music
+    * They want to go out/to festivals
 
-Methods that can be used for research:
-* https://cmdmethods.nl/cards/stepping-stones/empathy-map
-* https://cmdmethods.nl/cards/field/interview
-* https://cmdmethods.nl/cards/field/focus-group
+
+
