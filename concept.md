@@ -1,11 +1,11 @@
 # Concept
 
-**My feature:**<br>
+## My feature:<br>
 I want to create an application in which people can find and match other people on the basis of their taste in music. 
 
 The users will be able to find like-minded people and follow them. They will also be able to look at other peoples followers and who they're following.<br>
 
-**Competition:**<br>
+## Competition:<br>
 What other matching applications are out there?
 * Tinder: matching using a short description and a few photos.
 * Hinge: more or less the same as Tinder but focusses more on serious relationships.
