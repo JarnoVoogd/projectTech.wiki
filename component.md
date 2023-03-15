@@ -1,5 +1,9 @@
 # Client-side Component
 
+
+
+
+
 Explain how your client-side progressive enhancement works. 
 
 * What client-side JavaScript are you using? Explain your code.
