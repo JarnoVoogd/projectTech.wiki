@@ -1,5 +1,7 @@
 # Application Structure
 
+## 
+
 Write about how you structured your server and the client / server flow.
 
 * How does the client / server flow work in your application?
