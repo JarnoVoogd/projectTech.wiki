@@ -8,7 +8,7 @@ For my code editor I'll use, and have always used, Visual Studio Code. I have ex
 
 In my Visual Studio Code I use the 'One Dark Pro' theme, which is ironically an iconic Atom (code editor) theme. I also use the 'Material Icons Theme' which makes it alot easier to visually tell different files and folders apart. It gives all files and folders certain icons, I've provided the file icon sheet below.
 
-![Material Icons Theme Sheet](images\materialIconsLong.bmp)
+![Material Icons Theme Sheet](https://github.com/JarnoVoogd/projectTech/blob/main/public/wikiImages/materialIconsLong.bmp)
 
 ## Other extentions
 
