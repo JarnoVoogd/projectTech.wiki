@@ -20,6 +20,6 @@ I've been using the 'Live Server' extention for a while now. It's a very nice sh
 
 This extention is new for me, this project is the first time I'll be using it. I constantly console.log() different variables etc. This extention makes this process a lot faster and makes the logged items, if I log 3 variables at the same time for example, a lot easier to read. This extention also had a very nice feature built in, the feature of being able to comment all console.log()'s that you have in the current file. Deleting all console.log()'s is possible too, this extention is just a huge time saver.
 
-![Turbo Log Syntax](images\turboLog.png)
+![Turbo Log Syntax](https://github.com/JarnoVoogd/projectTech/blob/main/public/wikiImages/turboLog.png)
 
 As you can see in the image above, the syntax is really nice. It logs the file name, line, variable name and then the actual variable, this makes it really easy to find the exact response your console.log() returns.
