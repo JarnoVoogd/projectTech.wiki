@@ -24,5 +24,4 @@
 
 ## Meta 
 * [Feedback](https://github.com/JarnoVoogd/projectTech/wiki/feedback)
-* [Process](https://github.com/JarnoVoogd/projectTech/wiki/process)
 * [Resources](https://github.com/JarnoVoogd/projectTech/wiki/resources)
