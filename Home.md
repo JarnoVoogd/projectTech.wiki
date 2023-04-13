@@ -1,4 +1,3 @@
-<h2> Hi!</h2>
+## Hi
 
-In deze wiki houd ik wekelijks bij wat ik gedaan heb en wat ik nog moet doen voor Project Tech, Back-End en Front-End.
-
+### Welcome to RaveMatch, in this wiki you'll find everything you need to know.
