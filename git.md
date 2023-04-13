@@ -26,6 +26,8 @@ I used my standardized commit messages, as I have been for a while.
 
 * BROKEN: Used when I pushed broken (non-working) code
 
+* FIX: Used when I fix broken code
+
 #### Frequency of committing code
 
 I try to commit as often as possible, when I get code working or when I refactor something. This would've been at least a couple times a day.
