@@ -1,10 +1,7 @@
 # Application Structure
 
-## 
+In this project I did not use Routers and/or Controllers. In the team project I did all the routing and creating of controllers for my team, as well as the creation of file structures. I did not have the time to rewrite my code with Routers and Controllers for the resit (A1).
 
-Write about how you structured your server and the client / server flow.
+Currently my application structure is okay, not as clean as it would be with said Routers and Controllers but not messy
 
-* How does the client / server flow work in your application?
-* What data gets send form the client to the server? 
-* What do you do with the data on the server? (clean / filter etc.)
-* How did you structure your routes (did you mvc)?
+![structure](https://github.com/JarnoVoogd/projectTech/blob/main/public/wikiImages/structure.png)
